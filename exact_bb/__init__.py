@@ -1,0 +1,1 @@
+"""Exact multi-objective Branch-and-Bound solver package."""
