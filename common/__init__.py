@@ -1,0 +1,1 @@
+"""Shared geometric, graph, and multi-objective Pareto utilities."""
