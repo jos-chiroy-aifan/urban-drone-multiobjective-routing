@@ -1,0 +1,1 @@
+"""Geometric visibility and spatial insertion heuristic package."""
