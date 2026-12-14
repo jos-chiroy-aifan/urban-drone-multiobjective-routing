@@ -1,0 +1,13 @@
+N,algorithm,status,mean_time_ms,std_time_ms,peak_mem_kb,pareto_size,hypervolume,diversity,min_dist,min_risk,min_recharges
+10,exact_bb,timeout_bound,426.454,19.368,1045.72,3,6546.86,0.5207,338.45,776.21,2
+10,geo_heuristic,complete,14.248,0.995,4.22,3,4782.57,0.5868,360.79,851.98,2
+10,metaheuristic,complete,17.74,0.637,4.62,1,83491.63,0.0,338.55,786.28,2
+15,exact_bb,timeout_bound,2012.057,1.164,857.2,6,5859.12,0.3261,444.89,997.45,2
+15,geo_heuristic,complete,8.957,0.376,4.56,3,15948.28,0.6517,382.1,889.29,2
+15,metaheuristic,complete,21.113,1.018,6.44,4,10305.46,0.4631,395.56,916.28,2
+20,exact_bb,timeout_bound,2013.34,0.589,1073.54,3,13943.35,0.6913,475.01,1105.26,2
+20,geo_heuristic,complete,140.7,6.845,6.43,1,224070.23,0.0,395.45,943.93,2
+20,metaheuristic,complete,29.117,0.91,6.12,1,36738.39,0.0,487.26,1149.9,3
+25,exact_bb,timeout_bound,2013.525,1.057,785.99,8,2539.7,0.0907,433.73,1078.13,3
+25,geo_heuristic,complete,129.555,5.099,8.45,5,4361.75,0.3893,447.98,1124.47,2
+25,metaheuristic,complete,34.263,1.625,7.26,8,596.77,0.0282,575.7,1437.59,4
